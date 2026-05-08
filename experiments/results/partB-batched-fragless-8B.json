@@ -1,0 +1,41 @@
+{
+  "label": "batched-8B-batched-fragless",
+  "timestamp": "2026-05-06T17:50:48+0000",
+  "base_url": "http://localhost:8000",
+  "model": "Qwen/Qwen3-8B",
+  "server": {
+    "model": "Qwen/Qwen3-8B",
+    "dtype": "bfloat16",
+    "device": "cuda",
+    "mode": "batched",
+    "max_running": 8,
+    "torch_compile": false
+  },
+  "bench": {
+    "input_len": 512,
+    "output_len": 256,
+    "num_requests": 32,
+    "warmup_requests": 8,
+    "randomness": 1.0,
+    "seed": 42,
+    "concurrencies": [
+      16
+    ]
+  },
+  "results": [
+    {
+      "concurrency": 16,
+      "ok": 32,
+      "errored": 0,
+      "ttft_p50_ms": 33205.1288950006,
+      "ttft_p99_ms": 38145.810035459726,
+      "completion_p50_ms": 62234.54217499966,
+      "completion_p99_ms": 74413.41304582842,
+      "tpot_p50_ms": 144.8544432039104,
+      "tpot_p99_ms": 166.31895415616367,
+      "gen_tok_per_s": 51.666910577873054,
+      "total_output_tokens": 6982,
+      "wallclock_s": 135.1348459180008
+    }
+  ]
+}

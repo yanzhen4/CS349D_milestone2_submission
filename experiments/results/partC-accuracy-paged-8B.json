@@ -1,0 +1,30 @@
+{
+  "label": "accuracy-paged-8B",
+  "timestamp": "2026-05-06T18:05:06+0000",
+  "base_url": "http://localhost:8000",
+  "server": {
+    "model": "Qwen/Qwen3-8B",
+    "dtype": "bfloat16",
+    "device": "cuda",
+    "mode": "paged",
+    "max_running": 16,
+    "torch_compile": false,
+    "page_size": 256,
+    "mem_fraction_static": 0.85,
+    "kv_pool_num_pages": 98,
+    "kv_pool_total_mib": 3528.0
+  },
+  "bench": {
+    "dataset": "mmlu",
+    "num_samples": 100,
+    "max_tokens": 32,
+    "concurrency": 8,
+    "subjects": null
+  },
+  "results": {
+    "total": 100,
+    "correct": 61,
+    "accuracy": 0.61,
+    "avg_latency_s": 1.5769580110302195
+  }
+}

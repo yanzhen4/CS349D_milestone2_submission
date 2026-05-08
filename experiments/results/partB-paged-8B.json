@@ -1,0 +1,90 @@
+{
+  "label": "paged-8B",
+  "timestamp": "2026-05-06T16:34:05+0000",
+  "base_url": "http://localhost:8000",
+  "model": "Qwen/Qwen3-8B",
+  "server": {
+    "model": "Qwen/Qwen3-8B",
+    "dtype": "bfloat16",
+    "device": "cuda",
+    "mode": "paged",
+    "max_running": 16,
+    "torch_compile": false,
+    "page_size": 256,
+    "mem_fraction_static": 0.85,
+    "kv_pool_num_pages": 98,
+    "kv_pool_total_mib": 3528.0
+  },
+  "bench": {
+    "input_len": 512,
+    "output_len": 256,
+    "num_requests": 32,
+    "warmup_requests": 8,
+    "randomness": 1.0,
+    "seed": 42,
+    "concurrencies": [
+      1,
+      4,
+      8,
+      16
+    ]
+  },
+  "results": [
+    {
+      "concurrency": 1,
+      "ok": 32,
+      "errored": 0,
+      "ttft_p50_ms": 242.10659099844634,
+      "ttft_p99_ms": 250.13386714967055,
+      "completion_p50_ms": 17326.250685999184,
+      "completion_p99_ms": 17383.370726228968,
+      "tpot_p50_ms": 67.16611505097734,
+      "tpot_p99_ms": 70.40252281861285,
+      "gen_tok_per_s": 14.713579684215132,
+      "total_output_tokens": 6929,
+      "wallclock_s": 470.9255088639984
+    },
+    {
+      "concurrency": 4,
+      "ok": 32,
+      "errored": 0,
+      "ttft_p50_ms": 317.1575744981965,
+      "ttft_p99_ms": 842.4517104900951,
+      "completion_p50_ms": 20026.836498000193,
+      "completion_p99_ms": 20459.444087419943,
+      "tpot_p50_ms": 77.62145758038683,
+      "tpot_p99_ms": 89.07638526868242,
+      "gen_tok_per_s": 48.90075446033695,
+      "total_output_tokens": 7040,
+      "wallclock_s": 143.96505897899988
+    },
+    {
+      "concurrency": 8,
+      "ok": 32,
+      "errored": 0,
+      "ttft_p50_ms": 326.24208999914117,
+      "ttft_p99_ms": 1561.9822818495595,
+      "completion_p50_ms": 21971.002304499052,
+      "completion_p99_ms": 22620.144679490004,
+      "tpot_p50_ms": 84.21036729410915,
+      "tpot_p99_ms": 87.92135906924167,
+      "gen_tok_per_s": 81.61230651231189,
+      "total_output_tokens": 6976,
+      "wallclock_s": 85.47730480999962
+    },
+    {
+      "concurrency": 16,
+      "ok": 32,
+      "errored": 0,
+      "ttft_p50_ms": 2122.296285999255,
+      "ttft_p99_ms": 2976.776403640324,
+      "completion_p50_ms": 23993.50291200244,
+      "completion_p99_ms": 26502.552188389454,
+      "tpot_p50_ms": 92.25479070000624,
+      "tpot_p99_ms": 102.07713756360631,
+      "gen_tok_per_s": 141.48207291055914,
+      "total_output_tokens": 7035,
+      "wallclock_s": 49.72361413199906
+    }
+  ]
+}

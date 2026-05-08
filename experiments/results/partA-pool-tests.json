@@ -1,0 +1,130 @@
+{
+  "label": "partA",
+  "timestamp": "2026-05-06T07:53:13+0000",
+  "kind": "unit_tests",
+  "target": "miniengine.kv_memory_pool.KVMemoryPool",
+  "results": {
+    "total": 19,
+    "passed": 19,
+    "failed": 0,
+    "errored": 0,
+    "skipped": 0,
+    "exit_status": 0,
+    "test_cases": [
+      {
+        "name": "test_construction_shapes_and_dtype",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.001,
+        "passed": true
+      },
+      {
+        "name": "test_invalid_construction_args",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.001,
+        "passed": true
+      },
+      {
+        "name": "test_allocate_returns_distinct_indices",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.001,
+        "passed": true
+      },
+      {
+        "name": "test_allocate_zero_is_noop",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.001,
+        "passed": true
+      },
+      {
+        "name": "test_allocate_negative_raises",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.001,
+        "passed": true
+      },
+      {
+        "name": "test_free_returns_pages_to_pool",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.001,
+        "passed": true
+      },
+      {
+        "name": "test_alloc_free_alloc_no_leak",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.001,
+        "passed": true
+      },
+      {
+        "name": "test_freed_pages_are_reusable",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.001,
+        "passed": true
+      },
+      {
+        "name": "test_exhaustion_raises",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.001,
+        "passed": true
+      },
+      {
+        "name": "test_oversized_request_raises_without_partial_alloc",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.001,
+        "passed": true
+      },
+      {
+        "name": "test_pages_needed_ceiling",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.001,
+        "passed": true
+      },
+      {
+        "name": "test_pages_needed_negative_raises",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.001,
+        "passed": true
+      },
+      {
+        "name": "test_kv_caches_identity_stable_across_alloc_free",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.001,
+        "passed": true
+      },
+      {
+        "name": "test_kv_caches_are_separate_per_layer",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.001,
+        "passed": true
+      },
+      {
+        "name": "test_from_budget_derives_num_pages",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.001,
+        "passed": true
+      },
+      {
+        "name": "test_from_budget_floors",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.001,
+        "passed": true
+      },
+      {
+        "name": "test_from_budget_rejects_too_small_budget",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.0,
+        "passed": true
+      },
+      {
+        "name": "test_from_budget_dtype_affects_capacity",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.001,
+        "passed": true
+      },
+      {
+        "name": "test_pool_on_cuda",
+        "classname": "tests.test_kv_memory_pool",
+        "time_s": 0.143,
+        "passed": true
+      }
+    ]
+  }
+}
